@@ -1,58 +1,151 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# ✅ TaskFlow
 
-## About Laravel
+**A modern task management app to plan, track, and finish work — faster.**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Status](https://img.shields.io/badge/status-active-success)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+[Demo](#) · [Report Bug](https://github.com/AbdoNasser23/TaskFlow/issues) · [Request Feature](https://github.com/AbdoNasser23/TaskFlow/issues)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+</div>
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 📖 Table of Contents
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- [About](#-about)
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Screenshots](#-screenshots)
+- [Getting Started](#-getting-started)
+- [Usage](#-usage)
+- [Project Structure](#-project-structure)
+- [Roadmap](#-roadmap)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Contact](#-contact)
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## 🧭 About
 
-## Agentic Development
+TaskFlow helps individuals and teams organize their work in one place. Create tasks, set priorities and deadlines, and follow progress from start to finish.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+> _[Add 1–2 sentences about the problem this project solves.]_
+
+## ✨ Features
+
+- 📝 Create, edit, and delete tasks
+- 🏷️ Priorities and statuses (e.g. To Do / In Progress / Done)
+- 📅 Due dates and deadline tracking
+- 🔍 Search and filter tasks
+- 👤 User authentication _(if applicable)_
+- 📱 Responsive design
+- _[Add your own features]_
+
+## 🛠️ Tech Stack
+
+| Layer     | Technology |
+|-----------|------------|
+| Frontend  | [e.g. React, Vite, Tailwind CSS] |
+| Backend   | [e.g. Node.js / PHP / Django] |
+| Database  | [e.g. MySQL / MongoDB / SQLite] |
+| Tools     | Git, GitHub |
+
+## 📸 Screenshots
+
+| Dashboard | Task Details |
+|-----------|--------------|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Task](docs/screenshots/task.png) |
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) v18+ _(adjust to your stack)_
+- npm or yarn
+- _[Database / PHP / Python, etc.]_
+
+### Installation
 
 ```bash
-composer require laravel/boost --dev
+# 1. Clone the repository
+git clone https://github.com/AbdoNasser23/TaskFlow.git
 
-php artisan boost:install
+# 2. Enter the project directory
+cd TaskFlow
+
+# 3. Install dependencies
+npm install
+
+# 4. Set up environment variables
+cp .env.example .env
+
+# 5. Start the development server
+npm run dev
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Then open **http://localhost:5173** in your browser _(adjust the port)_.
 
-## Contributing
+### Environment Variables
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Variable       | Description              |
+|----------------|--------------------------|
+| `DB_HOST`      | Database host            |
+| `DB_NAME`      | Database name            |
+| `API_URL`      | Backend API base URL     |
 
-## Code of Conduct
+## 💡 Usage
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+1. Sign up or log in.
+2. Create a new project or task.
+3. Set a priority and due date.
+4. Update the status as you make progress.
 
-## Security Vulnerabilities
+## 📂 Project Structure
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```
+TaskFlow/
+├── src/            # Source code
+│   ├── components/ # UI components
+│   ├── pages/      # App pages
+│   └── ...
+├── public/         # Static assets
+├── package.json
+└── README.md
+```
 
-## License
+## 🗺️ Roadmap
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+- [x] Basic task CRUD
+- [ ] Team collaboration
+- [ ] Notifications and reminders
+- [ ] Dark mode
+- [ ] Mobile app
+
+See the [open issues](https://github.com/AbdoNasser23/TaskFlow/issues) for the full list.
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the project
+2. Create a feature branch: `git checkout -b feature/amazing-feature`
+3. Commit your changes: `git commit -m "Add amazing feature"`
+4. Push the branch: `git push origin feature/amazing-feature`
+5. Open a Pull Request
+
+## 📄 License
+
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
+
+## 📬 Contact
+
+**Abdo Nasser** — [@AbdoNasser23](https://github.com/AbdoNasser23)
+
+Project link: [https://github.com/AbdoNasser23/TaskFlow](https://github.com/AbdoNasser23/TaskFlow)
+
+---
+
+<div align="center">⭐ If you like this project, give it a star!</div>
