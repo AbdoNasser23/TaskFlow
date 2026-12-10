@@ -79,11 +79,11 @@ class TaskController extends Controller
 
     public function forceDelete(int $task)
     {
-        Gate::authorize('forceDelete', Task::class);
+
         /** @var \App\Models\User $user */
         $user = Auth::user();
         $task = $user->tasks()->onlyTrashed()->findOrFail($task);
-
+        Gate::authorize('forceDelete',$task);
         $task->forceDelete();
 
         return to_route('index');
@@ -91,11 +91,12 @@ class TaskController extends Controller
 
     public function restore(int $task)
     {
-        Gate::authorize('restore', Task::class);
+
         /** @var \App\Models\User $user */
         $user = Auth::user();
         $task = $user->tasks()->onlyTrashed()->findOrFail($task);
 
+        Gate::authorize('restore', $task);
         $task->restore();
 
         return to_route('index');
